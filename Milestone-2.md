@@ -1,4 +1,4 @@
-# Milestone 2: Security, Testing, and Containerization# 
+# Milestone 2: Security, Testing, and Containerization
 
 ## Security
 
