@@ -1,6 +1,6 @@
 # Load Balancing and Fault Tolerance
 
-## Application Architecture:
+## Application Logical Architecture:
 
 ![Architecture](https://github.com/airavata-courses/TeamSangam/blob/master/Milestone3-architecture.jpg)
 ## Load balancing and Fault tolerance:
