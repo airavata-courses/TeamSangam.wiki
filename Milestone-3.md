@@ -14,8 +14,9 @@
 ### Deployment Steps:
 
 **Requirements:** Zookeeper and Kafka installed on EC2 instances.
-**Zookeeper Installation**
 
+* [Apache Zookeeper Installation & Configuration](https://github.com/airavata-courses/TeamSangam/wiki/Zookeeper-Installation-on-EC2)
+* [Apache Kafka Installation & Configuration]
 
 
 The following steps have to be followed for deploying the application.
