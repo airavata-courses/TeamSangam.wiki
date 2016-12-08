@@ -14,7 +14,24 @@
 ### Deployment Steps:
 
 **Requirements:** Zookeeper and Kafka installed on EC2 instances.
+**Zookeeper Installation**
+`wget http://www-eu.apache.org/dist/zookeeper/zookeeper-3.4.9/zookeeper-3.4.9.tar.gz`
+ 
+tar -xvf zookeeper-3.4.9.tar.gz
+ 
+mv zookeeper-3.4.9 zookeeper
 
+rm -rf zookeeper-3.4.9.tar.gz
+
+cd zookeeper
+
+`cp conf/zoo_sample.cfg conf/zoo.cfg`
+ 
+`cd /opt`
+
+`sudo mkdir zookeeper`
+ 
+`cd zookeeper/`
 The following steps have to be followed for deploying the application.
 * **step-1:** Deploy the milestone3-mongo-replication branch first.
 * **step-2:** Deploy the milestone3-login and milestone3-homepage branches.
