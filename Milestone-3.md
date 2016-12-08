@@ -5,7 +5,7 @@
 ![Architecture](https://github.com/airavata-courses/TeamSangam/blob/master/Milestone3-architecture.jpg)
 ## Load balancing and Fault tolerance:
 
-We achieved 
+
 ### Technologies used: 
 
 1. Zookeeper
