@@ -1,4 +1,8 @@
+### Requirements
+* Zookeeper Installed, Configured, Up & Running
+* Make Sure Swap space is at least 4gb
 
+### Installation
 `wget http://www-us.apache.org/dist/kafka/0.10.1.0/kafka_2.11-0.10.1.0.tgz`
 
 `tar -xzf kafka_2.11-0.10.1.0.tgz`
@@ -6,6 +10,8 @@
 `mv kafka_2.11-0.10.1.0 kafka`
 
 `rm -rf kafka_2.11-0.10.1.0.tgz`
+
+### Configuration
 
 `cd kafka`
 
