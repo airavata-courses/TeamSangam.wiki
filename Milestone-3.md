@@ -15,15 +15,16 @@
 
 **Requirements:** Zookeeper and Kafka installed on EC2 instances.
 **Zookeeper Installation**
-`wget http://www-eu.apache.org/dist/zookeeper/zookeeper-3.4.9/zookeeper-3.4.9.tar.gz
- 
-tar -xvf zookeeper-3.4.9.tar.gz
- 
-mv zookeeper-3.4.9 zookeeper
 
-rm -rf zookeeper-3.4.9.tar.gz
+`wget http://www-eu.apache.org/dist/zookeeper/zookeeper-3.4.9/zookeeper-3.4.9.tar.gz`
+ 
+`tar -xvf zookeeper-3.4.9.tar.gz`
 
-cd zookeeper`
+`mv zookeeper-3.4.9 zookeeper`
+
+`rm -rf zookeeper-3.4.9.tar.gz`
+
+`cd zookeeper`
 
 `cp conf/zoo_sample.cfg conf/zoo.cfg`
  
