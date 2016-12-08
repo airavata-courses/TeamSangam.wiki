@@ -1,3 +1,5 @@
+### Installation
+
 `cd /home/ec2-user`
 
 `wget http://www-eu.apache.org/dist/zookeeper/zookeeper-3.4.9/zookeeper-3.4.9.tar.gz`
@@ -7,6 +9,8 @@
 `mv zookeeper-3.4.9 zookeeper`
 
 `rm -rf zookeeper-3.4.9.tar.gz`
+
+### Configuration
 
 `cd zookeeper`
 
@@ -24,17 +28,17 @@
 
 `vi conf/zoo.cfg`
 
-&nbsp;&nbsp;&nbsp;Add the below parameters in the file
+>&nbsp;&nbsp;&nbsp;Add the below parameters in the file
 
-&nbsp;&nbsp;&nbsp;dataDir=/opt/zookeeper
+>&nbsp;&nbsp;&nbsp;dataDir=/opt/zookeeper
 
-&nbsp;&nbsp;&nbsp;maxClientCnxns=100
+>&nbsp;&nbsp;&nbsp;maxClientCnxns=100
 
-&nbsp;&nbsp;&nbsp;server.1=0.0.0.0:2888:3888 (For the current server)
+>&nbsp;&nbsp;&nbsp;server.1=0.0.0.0:2888:3888 (For the current server)
 
-&nbsp;&nbsp;&nbsp;server.2=\<Private IP of server 2\>:2888:3888
+>&nbsp;&nbsp;&nbsp;server.2=\<Private IP of server 2\>:2888:3888
 
-&nbsp;&nbsp;&nbsp;server.3=\<Private IP of server 3\>:2888:3888
+>&nbsp;&nbsp;&nbsp;server.3=\<Private IP of server 3\>:2888:3888
 
 `sudo bin/zkServer.sh start`
  
