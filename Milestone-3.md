@@ -2,7 +2,12 @@
 
 ## Application Logical Architecture:
 
-![Architecture](https://github.com/airavata-courses/TeamSangam/blob/master/Milestone3-architecture.jpg)
+![Logical Architecture](https://github.com/airavata-courses/TeamSangam/blob/master/Milestone3-architecture.jpg)
+
+## Application Physical Architecture:
+
+![Physical Architecture](https://github.com/airavata-courses/TeamSangam/blob/master/Milestone3-physical%20architecture.jpg)
+
 ## Load balancing and Fault tolerance:
 
 
