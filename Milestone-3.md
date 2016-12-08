@@ -13,3 +13,7 @@ We achieved
 
 ### Deployment Steps:
 
+
+### Application URL:
+[http://ec2-54-193-113-156.us-west-1.compute.amazonaws.com:8080/login.html](http://ec2-54-193-113-156.us-west-1.compute.amazonaws.com:8080/login.html)
+
