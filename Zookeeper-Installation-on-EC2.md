@@ -40,6 +40,6 @@
  
 `sudo bin/zkServer.sh status`
 
-You should do these steps in at least 3 servers. For one server you will get the status as _Mode: Leader_ and for the rest you will get _Mode: follower_
+You should do these steps in at least 3 servers. For one server you will get the status as **_Mode: Leader_** and for the rest you will get **_Mode: follower_**
 
  
