@@ -24,15 +24,17 @@
 
 `vi conf/zoo.cfg`
 
-dataDir=/opt/zookeeper
+Add the below parameters in the file
 
-maxClientCnxns=100
+### dataDir=/opt/zookeeper
 
-server.1=0.0.0.0:2888:3888 (For the current server)
+### maxClientCnxns=100
 
-server.2=<Private IP of server 2>:2888:3888
+### server.1=0.0.0.0:2888:3888 (For the current server)
 
-server.3=<Private IP of server 3>:2888:3888
+### server.2=<Private IP of server 2>:2888:3888
+
+### server.3=<Private IP of server 3>:2888:3888
 
 `sudo bin/zkServer.sh start`
  
