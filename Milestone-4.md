@@ -18,7 +18,7 @@ In this milestone, we are submitting the user requests to Mesos cluster from run
 ## UI features:
 
 We've included the following features in UI for users to:
-1. check the status of all the submitted requests
+1. Check the status of all the submitted requests
 2. Resubmit the completed requests with some modifications
 
 We also have an admin page:
