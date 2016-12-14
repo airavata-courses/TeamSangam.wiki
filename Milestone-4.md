@@ -17,11 +17,13 @@ In this milestone, we are submitting the user requests to Mesos cluster from run
 
 ## UI features:
 
-We have included the following features in UI for users to:
+We've included the following features in UI for users to:
 1. check the status of all the submitted requests
 2. Resubmit the completed requests with some modifications
 
+We also have an admin page:
+* to check all the user statistics
+* to pull all the request details for a particular user.
 
-
-
+Admin page URL: [http://ec2-54-193-116-150.us-west-1.compute.amazonaws.com:8080/admin.html](http://ec2-54-193-116-150.us-west-1.compute.amazonaws.com:8080/admin.html)
  
