@@ -17,7 +17,7 @@ In this milestone, we are submitting the user requests to Mesos cluster from run
 
 ## Usage/Job submission:
 
-We've included the following features in UI for users to:
+We've included the following features in UI for users:
 
 1. User should login/signup to access the home page.
 2. On the home page the default view offers the form for a new job submission. The user can check already submitted jobs by clicking the 'Submitted Jobs' button.
@@ -32,5 +32,5 @@ We also have an admin page:
 * to check all the user statistics
 * to pull all the request details for a particular user.
 
-Admin page URL: [http://ec2-54-193-116-150.us-west-1.compute.amazonaws.com:8080/admin.html](http://ec2-54-193-116-150.us-west-1.compute.amazonaws.com:8080/admin.html)
+**Admin page URL**: [http://ec2-54-193-116-150.us-west-1.compute.amazonaws.com:8080/admin.html](http://ec2-54-193-116-150.us-west-1.compute.amazonaws.com:8080/admin.html)
  
